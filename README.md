@@ -1,3 +1,5 @@
+<img src="./assets/fantasyailab-banner.png" alt="Hui Li (Melon) — FantasyAI Lab" width="100%">
+
 # Hi, I'm Hui Li (Melon)
 
 I'm an AI full-stack engineer and the founder of [FantasyAI Lab](https://github.com/FantasyAILab). I build reliable AI agents, the harnesses that run them, and practical AI products.
