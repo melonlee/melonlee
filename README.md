@@ -9,13 +9,8 @@ I'm an AI full-stack engineer and the founder of [FantasyAI Lab](https://github.
 ### Personal projects
 
 - **[NeoHub](https://github.com/melonlee/NeoHub)** — A self-hosted, AI-native workspace for interest groups on web and macOS.
-- **[AgentREST](https://github.com/melonlee/AgentREST)** — A Spring Boot starter that exposes REST API endpoints as MCP tools for AI agents.
-
-### From FantasyAI Lab
-
 - **[capydown](https://github.com/FantasyAILab/capydown)** — A desktop Markdown editor for writers.
 - **[hepha-skill](https://github.com/FantasyAILab/hepha-skill)** — A coding agent skill that breaks large requirements into small, continuously shippable tasks.
-- **[sidonie](https://github.com/FantasyAILab/sidonie)** — A local-first AI learning companion for families.
 - **[f4code](https://github.com/FantasyAILab/f4code)** — A desktop and mobile app for running multiple AI agents with your own subscriptions.
 
 ### Research
