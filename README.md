@@ -18,5 +18,3 @@ I'm an AI full-stack engineer and the founder of [FantasyAI Lab](https://github.
 ### Research
 
 - [TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents](https://arxiv.org/abs/2612.08011) — arXiv, 2026
-
-> May we always stay curious about the world.
