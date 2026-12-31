@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./assets/fantasyailab-banner.png" alt="Hui Li (Melon) — FantasyAI Lab" width="70%">
-</p>
 
 # Hi, I'm Hui Li (Melon)
 
