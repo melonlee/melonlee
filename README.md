@@ -8,9 +8,8 @@ I'm an AI full-stack engineer and the founder of [FantasyAI Lab](https://github.
 ### Personal projects
 
 - **[NeoHub](https://github.com/melonlee/NeoHub)** — A self-hosted, AI-native workspace for interest groups on web and macOS.
-- **[capydown](https://github.com/FantasyAILab/capydown)** — A desktop Markdown editor for writers.
-- **[hepha-skill](https://github.com/FantasyAILab/hepha-skill)** — A coding agent skill that breaks large requirements into small, continuously shippable tasks.
-- **[f4code](https://github.com/FantasyAILab/f4code)** — A desktop and mobile app for running multiple AI agents with your own subscriptions.
+- **[Capydown](https://github.com/FantasyAILab/capydown)** — A desktop Markdown editor for writers.
+- **[F4Code](https://github.com/FantasyAILab/f4code)** — A desktop and mobile app for running multiple AI agents with your own subscriptions.
 
 ### Research
 
